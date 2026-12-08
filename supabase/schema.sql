@@ -104,3 +104,12 @@ create policy "admin delete media files" on storage.objects for delete using (bu
 --
 --  c) Recommended: Authentication → Sign In / Providers → turn OFF "Allow new users to sign up".
 -- =====================================================================
+
+-- 7. Table access for the website (newer Supabase projects don't grant this automatically)
+grant usage on schema public to anon, authenticated;
+grant select on public.pages, public.products, public.events, public.carousels, public.popups, public.media, public.settings to anon, authenticated;
+grant insert, update, delete on public.pages, public.products, public.events, public.carousels, public.popups, public.media, public.settings to authenticated;
+grant insert on public.messages to anon, authenticated;
+grant select, update, delete on public.messages to authenticated;
+grant select on public.admins to authenticated;
+grant execute on function public.is_admin() to anon, authenticated;

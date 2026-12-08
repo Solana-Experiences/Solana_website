@@ -10,7 +10,7 @@
   public repo — security is enforced by the database's row-level rules.
 */
 window.SOLANA_CONFIG = {
-  SUPABASE_URL: "https://qoktjeaeyzmzxpkrjuqi.supabase.co/rest/v1/",
+  SUPABASE_URL: "https://qoktjeaeyzmzxpkrjuqi.supabase.co",
   SUPABASE_KEY: "sb_publishable_ID2qw7l8sOvlLpjsP0u_DQ_nLRZvYBd",
   MEDIA_BUCKET: "media",
   SITE_URL: "https://solanaexperiences.in"
